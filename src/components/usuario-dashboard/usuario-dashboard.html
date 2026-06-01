@@ -1,0 +1,11 @@
+
+<div class="p-4">
+    <p>Id capturado u obtenido {{idCapturado}}</p>
+</div>
+
+<app-usuario-lista
+    [listaUsuarios]="listaUsuarios"
+    (idUsuarioEmitido)="capturarId($event)"
+>
+
+</app-usuario-lista>

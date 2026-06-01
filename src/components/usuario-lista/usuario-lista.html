@@ -1,0 +1,19 @@
+<div>
+    <!-- Una variable que reciba el usuario -->
+    <!-- De donde va extraer los usuarios -->
+    <!-- Como ultimo parametro se debe usar un identificador para obtener o identificar  el usuario (track) -->
+    @for(usuario of listaUsuarios(); track usuario.id){
+        <article>
+            <h2>Nombre: {{usuario.nombres}}</h2>
+            <p>Apellido Paterno: {{usuario.apellidoPaterno}}</p>
+            <p>Apellido Materno: {{usuario.apellidoPaterno}}</p>
+            <p>Carnet de identidad: {{usuario.ci}}</p>
+            <p>Número de celular: {{usuario.numeroCelular}}</p>
+            <p>Edad: {{usuario.edad}}</p>
+            <p>Estado: {{usuario.estado}}</p>
+
+            <!-- Agregar boton con la finalidad de enviar el id del usuario -->
+            <button (click)="emitirIdUsuario(usuario.id)" class="bg-cyan-200 p-1 rounded-2xl shadow-md cursor-pointer">Enviar</button>
+        </article>
+    }
+</div>
